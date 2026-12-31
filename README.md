@@ -1,0 +1,51 @@
+# Konstantinos Mavridis
+## Engineering Lead & Solution Architect
+
+> 18+ years delivering cloud-native systems and enterprise architecture.
+
+---
+
+## 🏛️ What I Do
+
+- **Cloud-Native Engineering** — Java / NestJS microservices, Kubernetes, event-driven systems
+- **Engineering Leadership** — Staff+ mentoring, cross-functional delivery, ADR-driven decisions
+- **Enterprise Architecture** — TOGAF ADM, capability modelling, roadmaps for regulated industries
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Konstantinos%20Mavridis-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/konstantinos-mavridis)
+
+---
+
+## ✍️ Writing & Thought Leadership
+
+I write about cloud-native engineering and architecture.
+
+[![Medium](https://img.shields.io/badge/Medium-konstantinos--mavridis-12100E?style=flat&logo=medium&logoColor=white)](https://konstantinos-mavridis.medium.com)
+[![Substack](https://img.shields.io/badge/Substack-kmavridis-FF6719?style=flat&logo=substack&logoColor=white)](https://kmavridis.substack.com)
+
+---
+
+## 🛠️ Tech Landscape
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Concurrency](https://img.shields.io/badge/Concurrency-Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat&logo=keycloak&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![TOGAF](https://img.shields.io/badge/TOGAF-In%20Progress-orange?style=flat)
+
+---
+
+## 📌 Featured Work
+
+| Project | What | Stack |
+|---|---|---|
+| [NavTrack](https://github.com/Konstantinos-Mavridis/NavTrack) | Real-time portfolio analytics engine | NestJS, Redis, PostgreSQL |
